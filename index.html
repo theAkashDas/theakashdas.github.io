@@ -1,182 +1,1017 @@
 <!DOCTYPE html>
-<html lang="en" light-mode="dark">
-
+<html lang="en">
 <head>
-    <title>Akash Das | Home</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="free portfolio template,portfolio template, portfolio website template, open source, open sourcing, contributing to open source" />
-    <meta name="description" content="This project serves free and beautiful portfolio template for everyone. Anyone can showcase their work including moocs, education, projects, experience,etc. to the world." />
-    <!-- Robot.txt -->
-    <meta name="robots" content="index,follow" />
-    <meta name="Googlebot" content="index,follow" />
-    <meta name="AdsBot-Google" content="index,follow" />
-    <meta property="og:site_name" content="https://portfolio.smaranjitghose.codes/">
-    <meta property="og:title" content="Akash Das | Home">
-    <meta property="og:description" content="This project serves free and beautiful portfolio template for everyone. Anyone can showcase their work including moocs, education, projects, experience,etc. to the world.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://portfolio.smaranjitghose.codes/">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:site" content="https://portfolio.smaranjitghose.codes/">
-    <meta name="application-name" content="Akash Das | Home" />
-    <meta name="apple-mobile-web-app-title" content="Akash Das | Home" />
-    <meta name="summary" content="An open source project aimed at providing free and beautiful templates to everyone for building their portfolio websites and showcase their work to the world." />
-    <!--For Dark/Light mode Toggle-->
-    <script src="https://code.iconify.design/1/1.0.4/iconify.min.js"></script>
-    <!--Import Google Icon Font-->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300&display=swap" rel="stylesheet">
-    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
-    <link rel="stylesheet" href="assets/css/preloader.css">
-    <link rel="stylesheet" href="assets/css/home.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="assets/images/favicon.png" type="image/x-png">
-    <!-- Font awesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <script defer src="./assets/js/dynamicTitle.js"></script>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M11CMZ12Q"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-M11CMZ12Q');
-    </script>
+    <title>Akash Das | R&D Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+<body>
+    <!-- Circuit Board Background Canvas -->
+    <canvas id="circuitCanvas"></canvas>
 
-<body class="no-scroll-preload">
-    <!-- loader -->
-    <div class="loader-container">
-        <div class="atom">
-            <div class="electron"></div>
-            <div class="electron-alpha"></div>
-            <div class="electron-omega"></div>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-logo">
+            <span class="logo-bracket">&lt;</span>AD<span class="logo-bracket">/&gt;</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+            <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#education" class="nav-link" data-section="education">Education</a>
+            <a href="#awards" class="nav-link" data-section="awards">Awards</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#awards" class="mobile-link">Awards</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting">
+                    <span class="terminal-prompt">&gt;_</span>
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="name-line">Akash</span>
+                    <span class="name-line accent">Das</span>
+                </h1>
+                <div class="hero-title-container">
+                    <div class="signal-wave" id="signalWave"></div>
+                    <p class="hero-title">R&D Engineer | Embedded Systems | RF & Microwave</p>
+                </div>
+                <p class="hero-description">
+                    Electronics & Communication engineering graduate.
+                    with a passion for problem-solving and innovation. Passionate about learning
+how intelligent hardware–software systems are build and explore AI-driven engineering workflows
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="2.5">0</div>
+                        <div class="stat-label">Years Experience</div>
+                        <svg class="stat-icon" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 4"/>
+                            <path d="M12 20 L18 26 L28 14" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="4">0</div>
+                        <div class="stat-label">Internships</div>
+                        <svg class="stat-icon" viewBox="0 0 40 40">
+                            <rect x="4" y="8" width="32" height="24" rx="2" fill="none" stroke="var(--accent)" stroke-width="1"/>
+                            <line x1="4" y1="16" x2="36" y2="16" stroke="var(--accent)" stroke-width="1"/>
+                            <circle cx="20" cy="22" r="4" fill="none" stroke="var(--accent)" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-label">Research Papers</div>
+                        <svg class="stat-icon" viewBox="0 0 40 40">
+                            <path d="M10 4 L30 4 L30 36 L10 36 Z" fill="none" stroke="var(--accent)" stroke-width="1"/>
+                            <line x1="14" y1="12" x2="26" y2="12" stroke="var(--accent)" stroke-width="1"/>
+                            <line x1="14" y1="18" x2="26" y2="18" stroke="var(--accent)" stroke-width="1"/>
+                            <line x1="14" y1="24" x2="22" y2="24" stroke="var(--accent)" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="7">0</div>
+                        <div class="stat-label">Awards</div>
+                        <svg class="stat-icon" viewBox="0 0 40 40">
+                            <polygon points="20,4 24,14 36,14 26,22 30,34 20,26 10,34 14,22 4,14 16,14" fill="none" stroke="var(--accent)" stroke-width="1"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#experience" class="btn btn-primary">
+                        <span class="btn-text">View My Work</span>
+                        <span class="btn-icon">&rarr;</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span class="btn-text">Get In Touch</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-osc-wrapper">
+                    <canvas id="oscilloscope"></canvas>
+                    <div class="oscilloscope-frame">
+                        <div class="osc-label">SIGNAL ANALYSIS</div>
+                        <div class="osc-controls">
+                            <div class="osc-knob"></div>
+                            <div class="osc-knob"></div>
+                            <div class="osc-knob"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-photos" id="heroPhotos">
+                    <div class="hero-photo-slide active">
+                        <img src="image/AD.jpg" alt="Debugging firmware with the ROS bot" loading="lazy">
+                        <div class="hero-photo-grain"></div>
+                        <div class="hero-photo-caption">
+                            <span class="hpc-tag">IIT Bombay</span>
+                            <p>Late-night firmware debugging</p>
+                        </div>
+                    </div>
+                    <div class="hero-photo-slide">
+                        <img src="image/AD1.jpg" alt="Working through kinematics on the whiteboard" loading="lazy">
+                        <div class="hero-photo-grain"></div>
+                        <div class="hero-photo-caption">
+                            <span class="hpc-tag">Robotics Lab</span>
+                            <p>Sketching kinematic equations</p>
+                        </div>
+                    </div>
+                    <div class="hero-photo-slide">
+                        <img src="image/AD2.jpg" alt="At Keysight Technologies R&D lab" loading="lazy">
+                        <div class="hero-photo-grain"></div>
+                        <div class="hero-photo-caption">
+                            <span class="hpc-tag">Keysight R&D</span>
+                            <p>Signal generator development</p>
+                        </div>
+                    </div>
+                    <div class="hero-photo-slide">
+                        <img src="image/ad3.jpg" alt="IIT Bombay Hall" loading="lazy">
+                        <div class="hero-photo-grain"></div>
+                        <div class="hero-photo-caption">
+                            <span class="hpc-tag">IIT Bombay Conference Hall</span>
+                            <p>Robotics Internship Showcase</p>
+                        </div>
+                    </div>
+                    <div class="hero-photo-dots">
+                        <button class="hp-dot active" onclick="goToHeroSlide(0)"></button>
+                        <button class="hp-dot" onclick="goToHeroSlide(1)"></button>
+                        <button class="hp-dot" onclick="goToHeroSlide(2)"></button>
+                        <button class="hp-dot" onclick="goToHeroSlide(3)"></button>
+                    </div>
+                    <div class="hero-photo-progress"><div class="hpp-bar"></div></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <div class="skills-panel">
+        <div class="skills-panel-inner">
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <svg class="skillcat-icon" viewBox="0 0 40 40">
+                        <path d="M14 10 L4 20 L14 30" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M26 10 L36 20 L26 30" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <line x1="23" y1="6" x2="17" y2="34" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <h3>Programming</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-chip">C++</span>
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">TypeScript</span>
+                    <span class="skill-chip">Data Structures & Algorithms</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <svg class="skillcat-icon" viewBox="0 0 40 40">
+                        <rect x="12" y="12" width="16" height="16" rx="1.5" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="16" y1="12" x2="16" y2="5" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="24" y1="12" x2="24" y2="5" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="16" y1="28" x2="16" y2="35" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="24" y1="28" x2="24" y2="35" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="12" y1="16" x2="5" y2="16" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="12" y1="24" x2="5" y2="24" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="28" y1="16" x2="35" y2="16" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="28" y1="24" x2="35" y2="24" stroke="var(--accent)" stroke-width="1.5"/>
+                    </svg>
+                    <h3>Embedded &amp; Hardware</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-chip">STM32 / ARM MCUs</span>
+                    <span class="skill-chip">Arduino</span>
+                    <span class="skill-chip">PCB Design (KiCad)</span>
+                    <span class="skill-chip">FreeRTOS</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <svg class="skillcat-icon" viewBox="0 0 40 40">
+                        <circle cx="20" cy="31" r="2" fill="var(--accent)"/>
+                        <line x1="20" y1="28" x2="20" y2="16" stroke="var(--accent)" stroke-width="1.5"/>
+                        <path d="M11 20 Q20 6 29 20" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M5 24 Q20 0 35 24" fill="none" stroke="var(--accent)" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                    <h3>RF &amp; Test Equipment</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-chip">VNA</span>
+                    <span class="skill-chip">Signal Generators</span>
+                    <span class="skill-chip">Spectrum Analyzers</span>
+                    <span class="skill-chip">RF & Microwave</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <svg class="skillcat-icon" viewBox="0 0 40 40">
+                        <circle cx="9" cy="9" r="4" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                        <circle cx="9" cy="31" r="4" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                        <circle cx="30" cy="20" r="4" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                        <line x1="9" y1="13" x2="9" y2="27" stroke="var(--accent)" stroke-width="1.5"/>
+                        <path d="M9 20 L26 20" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                    </svg>
+                    <h3>Tools &amp; Frameworks</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-chip">Git</span>
+                    <span class="skill-chip">ROS</span>
+                    <span class="skill-chip">STM32CubeIDE</span>
+                    <span class="skill-chip">LTSpice</span>
+                </div>
+            </div>
         </div>
     </div>
 
-    <!--Dynamic Nav Bar-->
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-number">01</div>
+                <h2 class="section-title">Education</h2>
+                <div class="section-line"></div>
+            </div>
 
-    <!--Particles effect-->
-    <div id="home">
-        <section class="center">
-            <div id="particles-js"></div>
-        </section>
-    </div>
-    <center>
-        <!-- Home Section -->
-        <div class="text col-sm-6" style="margin-top: 140px;">Hi <span class="wave"><img src="assets/images/Hand.gif" width="35px"></span>&nbsp;, I'm <span class="header">Akash Das</span>
-            <div class="center">
-                <div>
-                    <img src="assets/images/AD.jpeg" alt="" class="rounded-circle" height="200" width="250">
+            <div class="education-grid">
+                <div class="edu-card" data-aos="fade-up">
+                    <div class="edu-card-top">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4L2 16l22 12 22-12L24 4z" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                                <path d="M8 20v12c0 4 7.2 8 16 8s16-4 16-8V20" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                                <line x1="44" y1="16" x2="44" y2="36" stroke="var(--accent)" stroke-width="2"/>
+                                <circle cx="44" cy="38" r="2" fill="var(--accent)"/>
+                            </svg>
+                        </div>
+                        <div class="edu-period">Aug 2019 - May 2023</div>
+                    </div>
+                    <h3 class="edu-degree">Bachelor of Technology</h3>
+                    <p class="edu-field">Electronics & Communication Engineering</p>
+                    <p class="edu-institution">Institute of Engineering and Management <a href="https://iem.edu.in/" target="_blank" rel="noopener" class="edu-ext-link" title="Visit IEM website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></p>
+                    <p class="edu-university">MAKAUT, Kolkata</p>
+                    <div class="edu-score">
+                        <div class="score-ring">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(0,255,136,0.1)" stroke-width="6"/>
+                                <circle cx="50" cy="50" r="42" fill="none" stroke="var(--accent)" stroke-width="6"
+                                    stroke-dasharray="247" stroke-dashoffset="16" stroke-linecap="round"
+                                    transform="rotate(-90 50 50)"/>
+                            </svg>
+                            <div class="score-text">9.36</div>
+                        </div>
+                        <span class="score-label">CGPA / 10</span>
+                    </div>
+                    <div class="edu-coursework">
+                        <p class="coursework-label">Key Coursework</p>
+                        <div class="coursework-tags">
+                            <span>Embedded Systems</span>
+                            <span>Communication Systems</span>
+                            <span>Digital Electronics</span>
+                        </div>
+                    </div>
                 </div>
-                <br/>
-                <span style="display: inline;">I am into <span class="animated-text"
-                    data-words="Robotics, Embedded System Designs, Internet of Things"></span>
-                </span>
-                <div>
-                    <div class="social-icons">
 
-                        <a class="socialicon twitter" href="" target="_blank" rel="author">
-                            <!-- SVG code for twitter icon -->
-                            <svg class="twitter-icon" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 500 500" enable-background="new 0 0 500 500" xml:space="preserve">
-                                <!-- bird body -->
-                                <path id="body" fill="#5DA8DC" d="M142.9,364.1c-1.6,1-3,1.7-4,2.3c-3,1.5-7.9,3.8-14.9,6.9c-7,3.1-14.7,5.7-23.1,7.9
-                                                c-8.4,2.2-15.6,3.8-21.8,4.7c-6.2,0.9-12.2,1.5-18.1,1.8s-11.4,0.3-16.7,0c-5.2-0.3-8.5-0.5-9.6-0.6l-1.8-0.2l-0.4-0.1l-0.4-0.1v0.8
-                                                h0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H33l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l3.6,2.2c2.4,1.5,4.5,2.6,6.4,3.6
-                                                s6.6,3.3,14.1,7.1c7.6,3.7,16.6,7.4,27.2,11.1s18.6,6.2,24,7.4c5.4,1.3,12.8,2.6,22.2,3.9s14.9,2.1,16.3,2.2
-                                                c1.5,0.1,3.3,0.3,5.5,0.4l3.3,0.2v0.2h25.6v-0.2l14-1.3c9.3-0.9,17.6-2.1,25-3.3c7.3-1.3,14.9-3.1,22.8-5.5
-                                                c7.9-2.4,15.3-4.9,22.4-7.7c7.1-2.8,13.7-5.7,19.7-9c6.1-3.2,11.3-6,15.6-8.5c4.3-2.5,9.1-5.6,14.2-9.3c5.2-3.7,10-7.5,14.6-11.2
-                                                s7.1-5.9,7.7-6.4c0.6-0.6,4-4,10.2-10.2c6.2-6.3,11.3-11.9,15.4-16.8c4-5,8-10.3,12-15.9c3.9-5.6,8.3-12.5,13-20.6
-                                                s9.2-17.3,13.5-27.5s8-20.7,11-31.5c3-10.7,5.2-20.4,6.7-28.9s2.4-16.5,3-23.8c0.5-7.3,0.8-13.9,0.9-19.7s2.5-10.8,7.4-14.8
-                                                s9.9-8.5,15-13.7c5.1-5.1,7.9-8,8.3-8.7c0.5-0.7,0.9-1.1,1.1-1.2c0.3-0.1,2.1-2.3,5.3-6.7c3.3-4.4,5-6.6,5-6.7l0.1-0.1l0.2-0.4
-                                                l0.2-0.4l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.2-0.1l0.2-0.1V115l-1,0.3l-0.8,0.1
-                                                l-0.4,0.2l-0.4,0.2l-0.4,0.2l-0.4,0.2l-0.6,0.2l-1.2,0.4l-10.6,3.6c-6.7,2.2-13.7,4.1-21,5.7l-11,2.4h-1.9l0.1-0.1l0.1-0.1l0.1-0.1
-                                                l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.4-0.2l0.4-0.2l0.1-0.1l0.1-0.1l0.1-0.1l0.1-0.1l0.4-0.2l0.4-0.2l1.9-1.3
-                                                c1.3-0.9,2.4-1.8,3.3-2.8s2.8-2.7,5.6-5.1c2.8-2.4,6-6,9.5-10.7s6.5-9.4,8.8-14s3.6-7.2,3.7-7.9c0.1-0.6,0.3-1.2,0.4-1.6l0.2-0.6
-                                                l0.2-0.4l0.2-0.4l0.2-0.6l0.2-0.6l0.1-0.6l0.1-0.6l-0.4,0.1l-0.4,0.1l-0.1,0.1l-0.1,0.1l-0.1,0.1l-0.1,0.1l-0.4,0.2l-0.4,0.2
-                                                l-0.4,0.2l-0.4,0.2l-0.1,0.1c-0.1,0.1-0.8,0.4-1.9,1.2c-1.2,0.7-4.7,2.4-10.5,5s-11.6,5-17.5,7.1s-11.4,3.7-16.5,4.9
-                                                s-8.8,0.5-11.3-1.9c-2.4-2.4-5.2-4.7-8.3-6.9c-3.1-2.2-6.5-4.3-10.4-6.4c-3.8-2.1-7.7-3.9-11.8-5.5c-4-1.6-8.6-2.9-13.5-3.8
-                                                l-7.4-1.5h-20.5v0.1c0,0.1-1.7,0.4-5.1,0.9s-7.6,1.6-12.6,3.3c-5,1.7-10.4,4.2-16.3,7.4c-5.9,3.3-11.1,7-15.7,11.2
-                                                s-8.3,8.3-11.2,12.2c-2.9,3.9-5.2,7.4-7,10.5C221.5,163.3,231.3,307,142.9,364.1z" />
+                <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="edu-card-top">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="8" y="6" width="32" height="36" rx="2" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                                <line x1="14" y1="14" x2="34" y2="14" stroke="var(--accent)" stroke-width="1.5"/>
+                                <line x1="14" y1="20" x2="34" y2="20" stroke="var(--accent)" stroke-width="1.5"/>
+                                <line x1="14" y1="26" x2="28" y2="26" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="24" cy="36" r="4" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <div class="edu-period">Aug 2017 - May 2019</div>
+                    </div>
+                    <h3 class="edu-degree">Higher Secondary (ISC)</h3>
+                    <p class="edu-field">Science Stream</p>
+                    <p class="edu-institution">St. Jude's High School <a href="https://www.stjudeshighschool.com/" target="_blank" rel="noopener" class="edu-ext-link" title="Visit St. Jude's website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></p>
+                    <p class="edu-university">Kolkata</p>
+                    <div class="edu-score">
+                        <div class="score-ring">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(0,255,136,0.1)" stroke-width="6"/>
+                                <circle cx="50" cy="50" r="42" fill="none" stroke="var(--accent)" stroke-width="6"
+                                    stroke-dasharray="258" stroke-dashoffset="6" stroke-linecap="round"
+                                    transform="rotate(-90 50 50)"/>
+                            </svg>
+                            <div class="score-text">97.75%</div>
+                        </div>
+                        <span class="score-label">Percentage</span>
+                    </div>
+                    <div class="edu-coursework">
+                        <p class="coursework-label">Focus Areas</p>
+                        <div class="coursework-tags">
+                            <span>Computer Science</span>
+                            <span>Mathematics</span>
+                            <span>Physics</span>
+                            <span>Chemistry</span>
+                        </div>
+                    </div>
+                </div>
 
-                                <!-- wing1 -->
-                                <path id="wing1" fill="#5DA8DC" d="M233.2,181.5c-5-0.5-12.4-1.7-22.2-3.6c-9.8-1.8-16.8-3.3-20.8-4.5s-11.1-3.7-21.2-7.4
-                                                c-10.1-3.8-19.5-8-28.3-12.8c-8.8-4.7-16.8-9.5-24-14.4s-13.1-9.1-17.5-12.8c-4.5-3.7-7.1-6-7.9-7s-1.5-1.6-1.9-1.8
-                                                c-0.5-0.2-3.2-2.7-8-7.6s-9.1-9.2-12.6-13.2l-5.3-5.9l-0.1-0.1l-0.1-0.1L63.1,90l-0.2-0.4l-0.1-0.1l-0.1-0.1l-0.1-0.1l-0.1-0.1
-                                                l-0.1-0.1L62.3,89l-0.1-0.1l0,0.1l-0.1,0.1L62,89.2l0,0.1l-0.1,0.1L61.7,90l-0.2,0.6L57.9,98c-2.2,5-3.9,9.7-5.1,14.1
-                                                c-1.2,4.5-1.9,8.5-2.4,12c-0.4,3.5-0.5,7.8-0.4,12.8s0.7,10,1.8,15.1c1,5.1,2.6,10.2,4.6,15.2c2.1,5.1,4,9.2,5.8,12.5
-                                                c1.8,3.2,3.9,6.4,6.3,9.2c2.4,2.9,4.7,5.6,7.1,8.3s4.6,4.7,6.7,6.4c2.2,1.6,3.3,2.5,3.4,2.5l0.1,0.1l0.4,0.2l0.4,0.2l0.1,0.1
-                                                l0.1,0.1l0.1,0.1L87,207l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H85l-1.8-0.2
-                                                c-1.2-0.1-4.8-0.9-10.8-2.2s-11.1-2.9-15.1-4.7l-6.1-2.8l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.1l-0.4-0.1l0.7,8.3
-                                                c0.4,5.5,1.4,11,2.8,16.3c1.5,5.4,3.6,11,6.5,16.9s6.2,11.1,9.8,15.5c3.7,4.5,7,8.1,10.1,11c3.1,2.8,6.3,5.4,9.8,7.8
-                                                c3.4,2.4,8,4.8,13.8,7.3s9.3,3.9,10.6,4.3c1.3,0.4,2.2,0.6,2.8,0.8l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l-0.1,0.1l-0.1,0.1
-                                                l-0.1,0.1l-0.1,0.1l-1,0.2l-1,0.2l-0.8,0.2c-0.5,0.1-1.9,0.4-4.3,0.8s-6.6,0.6-12.8,0.8c-6.2,0.1-10.7,0-13.5-0.4l-4.3-0.6L81,288
-                                                l-0.6-0.1l0.1,0.4l0.1,0.4l0.2,0.6l0.2,0.6l3.2,7.2c2.2,4.8,4.4,9,6.7,12.7c2.3,3.7,5.1,7.2,8.3,10.7c3.2,3.5,5.8,6.2,7.9,8
-                                                c2.1,1.9,5.3,4.3,9.9,7.2c4.6,2.9,9.3,5.4,14.1,7.4c4.9,2.1,9.4,3.7,13.5,4.7c4.2,1,7.3,1.6,9.2,1.8c1.9,0.1,4,0.3,6.1,0.4l3.1,0.2
-                                                c117.9-117.9,82.9-167.7,82.9-167.7l-2.8-0.1C241.6,182.3,238.2,181.9,233.2,181.5z" />
-                                <!-- wing2 -->
-                                <path id="wing2" fill="#5DA8DC" d="M233.2,181.5c-5-0.5-12.4-1.7-22.2-3.6c-9.8-1.8-16.8-3.3-20.8-4.5s-11.1-3.7-21.2-7.4
-                                                c-10.1-3.8-19.5-8-28.3-12.8c-8.8-4.7-16.8-9.5-24-14.4s-13.1-9.1-17.5-12.8c-4.5-3.7-7.1-6-7.9-7s-1.5-1.6-1.9-1.8
-                                                c-0.5-0.2-3.2-2.7-8-7.6s-9.1-9.2-12.6-13.2l-5.3-5.9l-0.1-0.1l-0.1-0.1L63.1,90l-0.2-0.4l-0.1-0.1l-0.1-0.1l-0.1-0.1l-0.1-0.1
-                                                l-0.1-0.1L62.3,89l-0.1-0.1l0,0.1l-0.1,0.1L62,89.2l0,0.1l-0.1,0.1L61.7,90l-0.2,0.6L57.9,98c-2.2,5-3.9,9.7-5.1,14.1
-                                                c-1.2,4.5-1.9,8.5-2.4,12c-0.4,3.5-0.5,7.8-0.4,12.8s0.7,10,1.8,15.1c1,5.1,2.6,10.2,4.6,15.2c2.1,5.1,4,9.2,5.8,12.5
-                                                c1.8,3.2,3.9,6.4,6.3,9.2c2.4,2.9,4.7,5.6,7.1,8.3s4.6,4.7,6.7,6.4c2.2,1.6,3.3,2.5,3.4,2.5l0.1,0.1l0.4,0.2l0.4,0.2l0.1,0.1
-                                                l0.1,0.1l0.1,0.1L87,207l0.4,0.2l0.4,0.2l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1l0.1,0.1H85l-1.8-0.2
-                                                c-1.2-0.1-4.8-0.9-10.8-2.2s-11.1-2.9-15.1-4.7l-6.1-2.8l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.2l-0.4-0.1l-0.4-0.1l0.7,8.3
-                                                c0.4,5.5,1.4,11,2.8,16.3c1.5,5.4,3.6,11,6.5,16.9s6.2,11.1,9.8,15.5c3.7,4.5,7,8.1,10.1,11c3.1,2.8,6.3,5.4,9.8,7.8
-                                                c3.4,2.4,8,4.8,13.8,7.3s9.3,3.9,10.6,4.3c1.3,0.4,2.2,0.6,2.8,0.8l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l0.8,0.2l-0.1,0.1l-0.1,0.1
-                                                l-0.1,0.1l-0.1,0.1l-1,0.2l-1,0.2l-0.8,0.2c-0.5,0.1-1.9,0.4-4.3,0.8s-6.6,0.6-12.8,0.8c-6.2,0.1-10.7,0-13.5-0.4l-4.3-0.6L81,288
-                                                l-0.6-0.1l0.1,0.4l0.1,0.4l0.2,0.6l0.2,0.6l3.2,7.2c2.2,4.8,4.4,9,6.7,12.7c2.3,3.7,5.1,7.2,8.3,10.7c3.2,3.5,5.8,6.2,7.9,8
-                                                c2.1,1.9,5.3,4.3,9.9,7.2c4.6,2.9,9.3,5.4,14.1,7.4c4.9,2.1,9.4,3.7,13.5,4.7c4.2,1,7.3,1.6,9.2,1.8c1.9,0.1,4,0.3,6.1,0.4l3.1,0.2
-                                                c117.9-117.9,82.9-167.7,82.9-167.7l-2.8-0.1C241.6,182.3,238.2,181.9,233.2,181.5z" />
+                <div class="edu-card test-scores" data-aos="fade-up" data-aos-delay="200">
+                    <div class="edu-card-top">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4l4 8h8l-6 6 2 8-8-4-8 4 2-8-6-6h8l4-8z" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                                <circle cx="24" cy="36" r="8" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                                <text x="24" y="39" text-anchor="middle" fill="var(--accent)" font-size="8" font-weight="bold">A+</text>
                             </svg>
-                        </a>
-
-                        <a class="socialicon linkedin" href="https://www.linkedin.com/in/akash-das-16621219b/" target="_blank" rel="author">
-                            <svg class="linkedin-icon" xmlns="http://www.w3.org/2000/svg" width="35" viewBox="0 0 24 24" fill="#0e76a8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin">
-                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                        
-                        <a class="socialicon github" href="https://github.com/theAkashDas" target="_blank" rel="author">
-                            <!-- SVG code for Github icon -->
-                            <svg class="github-icon" width="45px" height="45px" viewBox="0 0 300 300">
-                                <!-- body -->
-                                <path id="body" d="M112.5,234.4v43.1c24.5,7.5,50.5,7.5,75,0V225c-0.4-11.1-4.9-21.6-12.7-29.6c30-3.4,59.5-23.5,59.5-64.1
-                                                            c0.9-13.9-3.3-27.7-11.8-38.7c4.1-11.6,3.7-24.4-1.3-35.7c0,0-11.2-3.7-37.5,13.8c-22.1-6.1-45.3-6.1-67.4,0
-                                                            C90.6,53.3,78.9,56.8,78.9,56.8c-5,11.3-5.4,24.1-1.3,35.7c-8.5,11.1-12.7,24.8-11.9,38.7c0.2,33.8,26.4,61.8,60.2,64.1
-                                                            c-5,4.7-8.1,11.1-8.6,18" />
-                                <!-- arm                             -->
-                                <path id="arm" d="M125.2,213.4c-13.9,7.8-31.5,2.8-39.3-11.2c-4.3-7.7-12-12.8-20.7-13.8c-11.2,0-4.6,6.4,0,9.4
-                                                            c6,5.1,10.8,11.5,13.8,18.8c2.9,7.4,7.7,24.1,41.5,17.8" />
-                            </svg>
-                        </a>
+                        </div>
+                        <div class="edu-period">September 2025</div>
+                    </div>
+                    <h3 class="edu-degree">Standardized Tests</h3>
+                    <p class="edu-field">Graduate School Preparation</p>
+                    <div class="test-score-grid">
+                        <div class="test-score-item">
+                            <div class="test-name">GRE</div>
+                            <div class="test-total">322<span>/340</span></div>
+                            <div class="test-breakdown">
+                                <div class="test-sub">
+                                    <span class="sub-label">Quant</span>
+                                    <span class="sub-score">170</span>
+                                    <div class="sub-bar"><div class="sub-fill" style="width: 100%"></div></div>
+                                </div>
+                                <div class="test-sub">
+                                    <span class="sub-label">Verbal</span>
+                                    <span class="sub-score">152</span>
+                                    <div class="sub-bar"><div class="sub-fill" style="width: 89.4%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="test-score-item">
+                            <div class="test-name">TOEFL iBT</div>
+                            <div class="test-total">105<span>/120</span></div>
+                            <div class="test-breakdown">
+                                <div class="test-sub">
+                                    <span class="sub-label">Score</span>
+                                    <span class="sub-score">105</span>
+                                    <div class="sub-bar"><div class="sub-fill" style="width: 87.5%"></div></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </center>
+    </section>
 
-    <br><br><br>
-    <!-- Dynamic footer section -->
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-number">02</div>
+                <h2 class="section-title">Experience</h2>
+                <div class="section-line"></div>
+            </div>
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G6D61F5TL4"></script>
-    <!-- Fetching our Google Tag Manager -->
+            <div class="timeline">
+                <!-- Keysight Full Time -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">
+                                <span class="date-badge">Oct 2023 - Present</span>
+                            </div>
+                            <h3 class="timeline-title">R&D Engineer Intermediate SW/FW</h3>
+                            <p class="timeline-company">Keysight Technologies <span class="location">Gurugram, India</span></p>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                                    </svg>
+                                </div>
+                                <p>Contributed to <strong>VNA Software Development</strong> for multiple releases in both GUI & Backend.</p>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 20V10M18 20V4M6 20v-4"/>
+                                    </svg>
+                                </div>
+                                <p>Promoted to <strong>Signal Generator Software Development Team</strong> for Radar Technologies in Pulse Building. Reduced Waveform Generation time by <span class="metric">~50%</span>.</p>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="8" r="5"/><path d="M3 21v-2a7 7 0 0114 0v2"/>
+                                    </svg>
+                                </div>
+                                <p>Spearheading AI-powered productivity tools. Selected for <strong>Keysight Technical Conference</strong> poster presentation on PCIe Testing Automation.</p>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                    </svg>
+                                </div>
+                                <p>Recognized as <strong>Key Contributor (2023-24)</strong> for delivering high quality products and enhancing team efficiency.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-tags">
+                            <span class="tag">VNA</span>
+                            <span class="tag">Signal Generator</span>
+                            <span class="tag">Radar</span>
+                            <span class="tag">PCIe</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                </div>
 
-    <!--JavaScript at end of body for optimized loading-->
-    <script src="assets/js/app.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js'></script>
-    <script src="assets/js/particle.js"></script>
+                <!-- Keysight Intern -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">
+                                <span class="date-badge">Feb 2023 - Aug 2023</span>
+                            </div>
+                            <h3 class="timeline-title">R&D Intern & Process Engineer</h3>
+                            <p class="timeline-company">Keysight Technologies <span class="location">Gurugram, India</span></p>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                                    </svg>
+                                </div>
+                                <p>Developed SCPI test cases for <strong>Pathwave X-Series Measurement Applications</strong>.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-tags">
+                            <span class="tag">SCPI</span>
+                            <span class="tag">RTSA</span>
+                            <span class="tag">Test Automation</span>
+                        </div>
+                    </div>
+                </div>
 
+                <!-- DRDO -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">
+                                <span class="date-badge">Dec 2022 - Feb 2023</span>
+                            </div>
+                            <h3 class="timeline-title">DRDO Project Intern</h3>
+                            <p class="timeline-company">Centre for AI and Robotics, DRDO <span class="location">Bengaluru, India</span></p>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </div>
+                                <p>Here I was working on a Mobile Robot, mainly on the part of autonomous mapping and sensor calibration. Implemented ROS bridge communication.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-tags">
+                            <span class="tag">ROS</span>
+                            <span class="tag">LIDAR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IIT Bombay -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">
+                                <span class="date-badge">Jun 2022 - Jul 2022</span>
+                            </div>
+                            <h3 class="timeline-title">e-Yantra IIT Bombay Summer Intern</h3>
+                            <p class="timeline-company">IIT Bombay <span class="location">Mumbai, India</span></p>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                                    </svg>
+                                </div>
+                                <p>Autonomous Navigation using ROS1, PCB design, Embedded Firmware development, and full hardware-software integration.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-tags">
+                            <span class="tag">ROS1</span>
+                            <span class="tag">PCB</span>
+                            <span class="tag">Firmware</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Praesus -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">
+                                <span class="date-badge">Nov 2020 - Jan 2022</span>
+                            </div>
+                            <h3 class="timeline-title">Embedded Developer Intern</h3>
+                            <p class="timeline-company">Praesus Technologies (Altor Smart Helmet) <span class="location">Kolkata, India</span></p>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/>
+                                    </svg>
+                                </div>
+                                <p>Developed embedded firmware for Smart Helmets on <strong>STM32</strong>. Interfaced sensors using I2C, SPI, UART protocols. Responsible for feature testing and debugging.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-tags">
+                            <span class="tag">STM32</span>
+                            <span class="tag">I2C</span>
+                            <span class="tag">SPI</span>
+                            <span class="tag">UART</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-number">03</div>
+                <h2 class="section-title">Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card featured" data-aos="fade-up">
+                    <div class="project-card-inner">
+                        <div class="project-circuit-bg">
+                            <canvas class="project-canvas" data-type="sine"></canvas>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-label">Featured Project</div>
+                            <h3 class="project-name">Prota - The ROS Bot</h3>
+                            <p class="project-desc">Autonomous Mobile Robot for Indoor Navigation and Mapping. Full-stack robotics project spanning PCB design, embedded firmware, and ROS integration.</p>
+                            <div class="project-tech">
+                                <span>Raspberry Pi</span>
+                                <span>ESP32</span>
+                                <span>ToF Sensors</span>
+                                <span>Lidar</span>
+                                <span>MPU</span>
+                                <span>ROS</span>
+                            </div>
+                            <div class="project-media-bar">
+                                <button class="media-btn" onclick="toggleMedia(this, 'image')" data-src="https://drive.google.com/thumbnail?id=1gOYQWfAJgHyTWKeRIon-f43MysKovtrr&sz=w1000">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                                    <span>Photo</span>
+                                </button>
+                                <button class="media-btn" onclick="toggleMedia(this, 'video')" data-src="https://drive.google.com/file/d/1gtw88z4x8_L5qcOElPDCN6Lj8OQkVTX_/preview">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span>Demo</span>
+                                </button>
+                            </div>
+                            <div class="project-media-panel"></div>
+                            <div class="project-date">Jun 2022 - Jul 2022</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card-inner">
+                        <div class="project-circuit-bg">
+                            <canvas class="project-canvas" data-type="square"></canvas>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-label">Swarm Robotics</div>
+                            <h3 class="project-name">Mini Racing Drone + SpiderBot</h3>
+                            <p class="project-desc">Swarm robotics concept connecting SpiderBot and Drone through MQTT with video processing capabilities.</p>
+                            <div class="project-tech">
+                                <span>STM32</span>
+                                <span>ESP32 Cam</span>
+                                <span>MQTT</span>
+                                <span>Betaflight</span>
+                            </div>
+                            <div class="project-media-bar">
+                                <button class="media-btn" onclick="toggleMedia(this, 'youtube')" data-src="https://www.youtube.com/watch?v=ddp_6pZX6rw" data-yt-id="ddp_6pZX6rw">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span>Demo</span>
+                                </button>
+                            </div>
+                            <div class="project-media-panel"></div>
+                            <div class="project-date">Dec 2022 - Jul 2023</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card-inner">
+                        <div class="project-circuit-bg">
+                            <canvas class="project-canvas" data-type="triangle"></canvas>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-label">eYantra Competition</div>
+                            <h3 class="project-name">Strawberry Stacker</h3>
+                            <p class="project-desc">Swarm drone project controlling two drones simultaneously for optimized pick-and-place in agriculture simulation.</p>
+                            <div class="project-tech">
+                                <span>ROS</span>
+                                <span>Gazebo</span>
+                                <span>C++</span>
+                                <span>PlotJuggler</span>
+                            </div>
+                            <div class="project-media-bar">
+                                <button class="media-btn" onclick="toggleMedia(this, 'video')" data-src="https://drive.google.com/file/d/1mQWjyGgMh99IvXbQ5hrY7dlnLXaYYRHZ/preview">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span>Demo</span>
+                                </button>
+                            </div>
+                            <div class="project-media-panel"></div>
+                            <div class="project-date">Aug 2021 - Feb 2022</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card-inner">
+                        <div class="project-circuit-bg">
+                            <canvas class="project-canvas" data-type="noise"></canvas>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-label">HID Controller</div>
+                            <h3 class="project-name">Wireless Motion Controller V2.0</h3>
+                            <p class="project-desc">Bluetooth motion joystick for AR/VR, simulation engines and games. Tested with STM32 and ESP32.</p>
+                            <div class="project-tech">
+                                <span>ESP32</span>
+                                <span>MPU</span>
+                                <span>Bluetooth</span>
+                                <span>C++</span>
+                            </div>
+                            <div class="project-media-bar">
+                                <button class="media-btn" onclick="toggleMedia(this, 'youtube')" data-src="https://www.youtube.com/watch?v=azdp5YXCSPE" data-yt-id="azdp5YXCSPE">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span>Demo</span>
+                                </button>
+                            </div>
+                            <div class="project-media-panel"></div>
+                            <div class="project-date">Aug 2021 - Dec 2021</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Research -->
+            <div class="research-section">
+                <h3 class="subsection-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                        <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                    </svg>
+                    Research Publications
+                </h3>
+                <div class="research-list">
+                    <div class="research-item" data-aos="fade-up">
+                        <div class="research-year">2024-25</div>
+                        <div class="research-info">
+                            <h4>High-Speed PCIe Cable Compliance Solution</h4>
+                            <p>A Critical Enabler for Scalable AI Architectures and Data Centers</p>
+                            <div class="research-meta">
+                                <span class="research-venue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
+                                    Keysight Technical Conference (KTC) 2025, San Francisco
+                                </span>
+                            </div>
+                            <div class="research-actions">
+                                <button class="research-fig-btn" onclick="toggleResearchFig(this)">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                                    <span>View Figure</span>
+                                    <svg class="fig-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><polyline points="6 9 12 15 18 9"/></svg>
+                                </button>
+                                <a href="https://drive.google.com/file/d/1YERxss6mviSbuVj1zd_LOJFMuc4ySg8Q/view?usp=sharing" target="_blank" rel="noopener" class="research-link-btn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    <span>Read Abstract</span>
+                                </a>
+                            </div>
+                            <div class="research-fig-panel">
+                                <img src="image/high_speed.png" alt="VNA Simulator - PCIe Cable Compliance Testing" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                                <span class="fig-caption">Fig: VNA Simulator — PCIe cable S-parameter compliance test results</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="research-item" data-aos="fade-up">
+                        <div class="research-year">2021-22</div>
+                        <div class="research-info">
+                            <h4>Kinematic Analysis of Stewart Platform using MATLAB</h4>
+                            <p>Published research on parallel manipulator kinematics</p>
+                            <div class="research-meta">
+                                <span class="research-venue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                                    IEEE - 2021 5th International Conference on Electronics, Materials Engineering & Nano-Technology (IEMENTech)
+                                </span>
+                            </div>
+                            <div class="research-actions">
+                                <button class="research-fig-btn" onclick="toggleResearchFig(this)">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                                    <span>View Figure</span>
+                                    <svg class="fig-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><polyline points="6 9 12 15 18 9"/></svg>
+                                </button>
+                                <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1Nq_MecAAAAJ&citation_for_view=1Nq_MecAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener" class="research-link-btn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    <span>Read Paper</span>
+                                </a>
+                            </div>
+                            <div class="research-fig-panel">
+                                <img src="image/kinematic.jpg" alt="Stewart Platform - Kinematic Model Diagram" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                                <span class="fig-caption">Fig: Stewart Platform — 6-DOF parallel manipulator kinematic model</span>
+                            </div>
+                        </div>
+                    </div> -->
+                    <div class="research-item" data-aos="fade-up">
+                        <div class="research-year">2020-21</div>
+                        <div class="research-info">
+                            <h4>Automatic Dual-Axis Solar Tracker With Solar Panel</h4>
+                            <p>Renewable energy optimization through automated tracking</p>
+                            <div class="research-meta">
+                                <span class="research-venue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                    World Journal of Engineering Research and Technology (WJERT), Vol 10, Issue 1, Jan 2021
+                                </span>
+                            </div>
+                            <div class="research-actions">
+                                <button class="research-fig-btn" onclick="toggleResearchFig(this)">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                                    <span>View Figure</span>
+                                    <svg class="fig-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><polyline points="6 9 12 15 18 9"/></svg>
+                                </button>
+                                <a href="https://drive.google.com/file/d/1y-bfZdUdBtZwZofGh8yLhqA2o_LilF77/view?usp=sharing" target="_blank" rel="noopener" class="research-link-btn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    <span>Read Paper</span>
+                                </a>
+                            </div>
+                            <div class="research-fig-panel">
+                                <img src="image/dual_axis.jpg" alt="Dual-Axis Solar Tracker Hardware Setup" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                                <span class="fig-caption">Fig: Dual-Axis Solar Tracker — Arduino-based LDR tracking prototype</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-number">04</div>
+                <h2 class="section-title">Awards & Recognition</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="awards-grid">
+                <div class="award-card" data-aos="fade-up">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <path d="M24 4l6 12h14l-11 8 4 14-13-9-13 9 4-14L4 16h14l6-12z" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>KTC 2025</h4>
+                    <p>Selected for Poster Presentation at Keysight Technical Conference, San Francisco - PCIe Testing Automation</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/KTC_Akash.PNG" alt="KTC 2025 Certificate" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <circle cx="24" cy="20" r="12" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                            <text x="24" y="24" text-anchor="middle" fill="var(--gold)" font-size="12" font-weight="bold">8</text>
+                            <path d="M16 32l-4 12h24l-4-12" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>Ranked 8th in ECE</h4>
+                    <p>Institute of Engineering & Management, MAKAUT</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/rank_cert.jpg" alt="Rank Certificate - 8th in ECE" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                            <path d="M16 24l6 6 10-12" fill="none" stroke="var(--gold)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <h4>Senior National Scholar</h4>
+                    <p>JBNSTS 2019 - State Government of India</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/jbnsts.jpg" alt="JBNSTS Senior National Scholar Certificate" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <path d="M24 8L8 20v20h32V20L24 8z" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                            <path d="M18 40V28h12v12" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>eYantra Finalist</h4>
+                    <p>Top 8 finalists in national robotics competition, IIT Bombay 2021-22</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/eyantra.jpg" alt="eYantra Finalist Certificate - IIT Bombay" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <circle cx="24" cy="24" r="16" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                            <path d="M24 12v12l8 4" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>Best Scientific Mind</h4>
+                    <p>Director's Award - Institute of Engineering & Management</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/directoraward.jpg" alt="Director's Award Certificate" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <path d="M4 24h40M24 4v40M10 10l28 28M38 10L10 38" fill="none" stroke="var(--gold)" stroke-width="1.5"/>
+                            <circle cx="24" cy="24" r="8" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>IISF 2021</h4>
+                    <p>Two projects in top 50 among 1200 at India International Science Festival</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/iisf.jpg" alt="IISF 2021 Certificate" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+
+                <div class="award-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="award-icon-wrapper">
+                        <div class="award-glow"></div>
+                        <svg viewBox="0 0 48 48" fill="none" class="award-icon">
+                            <path d="M12 8h24v32l-12-8-12 8V8z" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                            <line x1="18" y1="16" x2="30" y2="16" stroke="var(--gold)" stroke-width="2"/>
+                            <line x1="18" y1="22" x2="26" y2="22" stroke="var(--gold)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>ISC Topper 2019</h4>
+                    <p>St Jude's High School - Appreciation from Chief Minister, Govt of West Bengal</p>
+                    <button class="cert-toggle" onclick="toggleCert(this)">
+                        <span>View Certificate</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="cert-dropdown">
+                        <img src="image/cm.jpg" alt="ISC Topper Certificate - Chief Minister Appreciation" loading="lazy" onclick="openLightbox(this.src, this.alt)">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-number">05</div>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>Whether you want to discuss embedded systems, collaborate on a project, or just say hello - my inbox is always open.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:akashdas250901@gmail.com" class="contact-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <span>akashdas250901@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/akash-das-16621219b/" target="_blank" class="contact-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/theAkashDas" target="_blank" class="contact-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-circuit">
+            <canvas id="footerCircuit"></canvas>
+        </div>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-bracket">&lt;</span>Akash Das<span class="logo-bracket">/&gt;</span>
+            </div>
+            <p class="footer-text">Designed & Built with passion for engineering</p>
+            <div class="footer-equation">
+                V = IR &nbsp;&bull;&nbsp; F = ma &nbsp;&bull;&nbsp; e<sup>i&pi;</sup> + 1 = 0
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Lightbox -->
+    <div class="cert-lightbox" id="certLightbox" onclick="closeLightbox(event)">
+        <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
+        <img id="lightboxImg" src="" alt="">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,317 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.3in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.4in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\justifying
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-9pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-8pt}
+}
+\newcommand{\scoresection}[2]{
+\resumeentry{#1}\vspace{-7pt}{#2}\vspace{-12pt}
+}
+
+\newcommand{\scoreentry}[1]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small #1} & {} \\ % Uses \textit{\small} for the main score text
+    \end{tabular*}\vspace{-9pt} % Tighter line spacing: -9pt instead of -7pt
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7.5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\hypersetup{
+    colorlinks=true,      % Enable coloring of links
+    linkcolor=blue,       % Set internal link color (e.g., section links)
+    filecolor=blue,       % Set file link color
+    urlcolor=blue         % Set external link color
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Akash Das} \\ \vspace{1pt}
+    \small +91 6289841135 $|$ \href{mailto:akashdas250901@gmail.com}{\underline{akashdas250901@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/akash-das-16621219b/}{\underline{linkedin.com/in/akashdas}} $|$
+    \href{https://github.com/theAkashDas}{\underline{github.com/theAkashDas}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{Institute of Engineering and Management}}{Kolkata, India}
+      {\textnormal{Maulana Abul Kalam Azad University of Technology (MAKAUT, previously WBUT})}{}
+      \resumeSubSubheading
+      {Bachelor of Technology in Electronics and Communication Engineering
+      \href{https://drive.google.com/file/d/1TQEdySDyQs9_F6gfS4NuCSuC_zBV9e7l/view?usp=sharing}{\textnormal{[Certificate]}}}{Aug. 2019 -- May 2023}
+      \resumeItemListStart
+            \resumeItem{CGPA: 9.36 out of 10 \href{https://drive.google.com/file/d/19_hC_GnXHc6pCTRV3cJ2Qhv694f2u0zd/view?usp=sharing}{[Transcript]}}
+            \resumeItem{Coursework : Microcontrollers, Microprocessors, Analog and Digital Electronics, Basic Control Theory, English, Coding Languages like C++, python, Data Structures and many other related subjects.}
+            \resumeItemListEnd
+     \resumeSubheading
+      {\textbf{St. Jude's High School}}{Kolkata, India}
+      {Indian School Certificate Examination (ISC)}{Aug. 2017 -- May 2019}
+      \resumeItemListStart
+      \resumeItem{Percentage: 97.75\%}
+      \resumeItem{Focus Areas : Computer Science, Mathematics, Physics, Chemistry, English}
+      \resumeItemListEnd 
+      \scoresection{\textbf{Standardized Test Scores \textnormal{(September 2025)}}}{
+      \begin{itemize}
+        \item\small {GRE: 322/340 (Quantitative 170, Verbal 152)
+        \href{https://drive.google.com/file/d/1AH2l-a5PpaDhl9F99X47w4g19W-4zfGh/view?usp=sharing}{ [Score]}}
+        \item \small {TOEFL iBT: 105/120
+        \href{https://drive.google.com/file/d/1XVQ5XqCY5H0xzPNkeY3UhKBj5kTNmMrS/view?usp=sharing}{ [Score]}}
+      \end{itemize}
+}
+  \resumeSubHeadingListEnd
+  
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming}{: C++, Python (Basics), Typescript (Basics)}\\
+     \textbf{Embedded \& Hardware}{: ARM based micro controller like STM32, Arduino, PCB Design (KiCad), RF Instruments (VNA, Signal Generator, Spectrum Analyzer)} \\
+     \textbf{Core Expertise}{: Embedded Systems, RTOS, Signal Processing, Communication System, Data Structure \& Algorithm} \\
+     \textbf{Frameworks/Tools}{: Git, Visual Studio, Kicad, STM32CubeIDE, LTSpice, ROS} \\
+     \textbf{Leadership \& Management}{: Agile Methodologies (Scrum), Cross-functional Collaboration, Project Ownership}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{R\&D Engineer Intermediate SW/FW} \href{https://drive.google.com/file/d/1ljE72lMiVI0XY84evDx-wI4qCzRtiiEp/view?usp=sharing}{[Joining Letter]}}{October 2023 -- Present}
+      {Keysight Technologies}{Gurugram, India}
+      \resumeItemListStart
+        \resumeItem{Contributed in VNA Software Development for new NPIs both in GUI \& Backend. Got invited from the headquarter to represent my team for some business requirements. \href{https://drive.google.com/file/d/1sFXn4hpxgv36MykUkTViZtuFXANz0eOO/view?usp=sharing}{[Invitition Letter]}}
+        \resumeItem{I was promoted to Keysight's Signal Generator Software Development Team for Radar Technologies in Pulse Building for my major contributions. The project required rapid adaptation and full-stack development to successfully deliver the product to the customer. Reduced the Waveform Generation time by about 50\%. Currently spearheading a critical project using assistive AI technologies to increase the teams productivity by good amount. Again got invited from the headquater for representing the team in Keysight Technical Conference for an innovative idea on Testing Automation for PCIe. \href{https://drive.google.com/file/d/165b-vR5jMNxOTbpq-IsaOMYmixrS2STw/view?usp=sharing}{[Selection Mail]}}
+        \resumeItem{Led the local development efforts, coordinating with international teams to deliver features to the customers on time. Getting hands on expertise with RF \& Microwave products. (VNA, Signal Generators, Amplifiers, Filters).} 
+        \resumeItem{I was recognized as the Key Contributor (2023-24) for delivering high quality products, enhancing team efficiency and solving problems. \href{https://drive.google.com/file/d/1QnMVQdF4hKUuFpmYMEak9n8x-s3DGLVT/view?usp=sharing}{[Appreciation Letter]}}
+      \resumeItemListEnd
+      \resumeSubHeadingListEnd
+
+%-----------INTERNSHIP-----------
+\section{Internships}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{R\&D Intern \& Process Engineer} \href{https://drive.google.com/file/d/1OHGPnBoS4Xwn1Cu5WhcwG_juXt3I-8MF/view?usp=sharing}{[Completion Certificate]}}{February 2023 - August 2023}
+      {Keysight Technologies}{Gurugram, India}
+      \resumeItemListStart
+        \resumeItem{Here I was responsible for testing and validating parts of a Keysight's software. I have been working on Standard Commands for Peripheral Instruments (SCPI), developing test cases for several Pathwave X-Series Measurement Applications. I was successful in helping my team migrate test files for their current software runs which helped the team reduce the time taken by 40\%. I have also worked on the testing process of one of their products RTSA and configured the Test Files for new hardware additions.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{DRDO Project Intern} \href{https://drive.google.com/file/d/1ytAopmxtR_6Qxx1WwjKPkIo2wn3bdBQh/view?usp=sharing}{[Completion Certificate]}}{December 2022-February 2023}
+      {Centre for Artificial Intelligence and Robotics, DRDO}{Bengaluru, India}
+      \resumeItemListStart
+        \resumeItem{Here I was working on a Mobile Robot, mainly on the part of LVI Odometry and sensor calibration under the guidance of Shri Sumit Veerawal, Scientist `D'. Helped the team in developing ways to interact between different ROS frameworks using ROS bridge communication. Also helped them find a defect in the inertial data which corresponded to some erroneous mapping.}
+        \resumeItem{Reduced high overhead created by the LIDAR point cloud data. Implemented the Voxel Grid Algorithm.}
+    \resumeItemListEnd
+        \resumeSubheading
+      {\textbf{e-Yantra IIT Bombay Summer Intern} \href{https://drive.google.com/file/d/1ntIQii6B7mrYdXIjDDfaqDVUWBIfjc7C/view?usp=share_link}{[Completion Certificate]}}{June 2022 - July 2022}
+      {IIT Bombay}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Here I have worked on the Autonomous Navigation using ROS1 in Mobile Robot. I was involved in the design of PCBs for our project. Other than that I have worked on Embedded Firmware development and lastly on the overall hardware and software integration.}
+    \resumeItemListEnd
+        \resumeSubheading
+      {\textbf{Embedded Developer Intern} \href{https://drive.google.com/file/d/1RjCGjvPJ_AhzmIFJynd76FOvAUW_zQYN/view?usp=sharing}{[LoR]}}{November 2020 - January 2022}
+      {Praesus Technologies (Altor Smart Helmet)}{Kolkata, India}
+      \resumeItemListStart
+        \resumeItem{Here I have worked on research and the development of the embedded firmware for Smart Helmets.}
+        \resumeItem{I have mainly worked on STM32 Micro controllers and interfaced various sensors during the RnD stage of the Smart Helmets. While interfacing, I worked on different wired communication protocols like I2C, SPI, UART.}
+        \resumeItem{I was also responsible for testing product's features and analysing the test results and in the end debugging unexpected behaviours.}
+    \resumeItemListEnd
+
+
+
+  \resumeSubHeadingListEnd
+
+
+
+%-----------PROJECTS-----------
+\section{Projects \href{https://drive.google.com/file/d/1GufwzYWtQc33f86bq-1IYyzRecstKyRX/view?usp=sharing}{ [Image]}}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Prota - The ROS Bot : }\href{https://drive.google.com/file/d/1gOYQWfAJgHyTWKeRIon-f43MysKovtrr/view?usp=sharing}{[Image]}\href{https://drive.google.com/file/d/1gtw88z4x8_L5qcOElPDCN6Lj8OQkVTX_/view?usp=sharing}{[Video]}}{June 2022 -- July 2022}
+          \resumeItemListStart
+            \resumeItem{Autonomous Mobile Robot for Indoor Navigation and SLAM. Worked on ROS, PCB designing and Embedded Firmware Development. \emph{(Raspberry Pi, ESP32, ToF Sensors, Lidar, MPU, Encoders)}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Mini Racing Drone with SpiderBot : }\href{https://www.youtube.com/watch?v=ddp_6pZX6rw}{[Video]}}{December 2022 -- July 2023}
+          \resumeItemListStart
+            \resumeItem{Implemented a small concept of Swarm Robotics in this project, connecting the SpiderBot and the Drone through MQTT. The Drone also had video processing capabilities. \emph{(stm32, flysky, 8250 coreless motors, ESP32 cam, Betaflight, Servo Motors, Servo Driver)}}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{Strawberry Stacker : }\href{https://drive.google.com/file/d/1mQWjyGgMh99IvXbQ5hrY7dlnLXaYYRHZ/view?usp=sharing}{[Video]}}{August 2021 -- February 2022}
+          \resumeItemListStart
+            \resumeItem{This was a swarm drone based project that was developed as a part of eYantra Robotics Competition. Here we had to control two drones simultaneously to perform an optimized pick and place maneuvers in an agriculture field. \emph{ROS, Gazebo, python, C++, PlotJuggler}}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{Wireless Human Interface Device Motion Controller V2.0 : }\href{https://youtu.be/azdp5YXCSPE}{[Video]}}{August 2021 -- December 2021}
+          \resumeItemListStart
+            \resumeItem{Its a Bluetooth controlled motion joystick for AR,VR, simulation engines and games. It was tested with both stm32 and esp32 boards. \emph{ESP32, MPU, Analog Sticks, C++}}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+  %-----------VOLUNTEERING EXPERIENCES-----------
+  \section{Research Experience}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{High-Speed PCIe Cable Compliance Solution: A Critical Enabler for Scalable AI Architectures}\\ \textbf{and Data Centers.} \href{https://drive.google.com/file/d/1YERxss6mviSbuVj1zd_LOJFMuc4ySg8Q/view?usp=sharing}{[Link]}  \emph{}}{2024-25}
+      \resumeProjectHeading
+          {\textbf{Kinematic Analysis of Stewart Platform using MATLAB. }\href{\detokenize{https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1Nq_MecAAAAJ&citation_for_view=1Nq_MecAAAAJ:u5HHmVD_uO8C}}
+{[Link]}  \emph{}}{2021-22}
+      \resumeProjectHeading
+          {\textbf{Automatic Dual-Axis Solar Tracker With Solar Panel. }\href{https://drive.google.com/file/d/1y-bfZdUdBtZwZofGh8yLhqA2o_LilF77/view?usp=sharing}{[Link]}  \emph{}}{2020-21}    
+         
+\resumeSubHeadingListEnd
+
+
+  %-----------AWARDS & RECOGNITIONS-----------
+  \section{Awards \& Recognitions}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+           {\textbf{Keysight Technical Conference (KTC) 2025, Keysight Technologies} {: Got selected for Poster Presentation }\\ {\hspace{1cm}in KTC, San Francisco for my idea on Testing Automation with PCIe \href{https://drive.google.com/file/d/1AAknQcpqmsdjGcAYlr8FfBDBCxwr8tz-/view?usp=sharing}{[Invitition]}}  \emph{}}{}
+    \resumeProjectHeading       
+          {\textbf{Ranked 8th in ECE Department} {: Institute of Engineering \& Management, MAKAUT }{\href{https://drive.google.com/file/d/1hBzeT5M53PV-J8ZwqZo096WZOuRMc6-z/view?usp=sharing}{[Certificate]}}  \emph{}}{}
+    \resumeProjectHeading       
+          {\textbf{Senior National Scholar 2019 (Under the State Government of India)} {: Jagadish Bose National Science}\\ {\hspace{1cm}Talent Search (JBNSTS) \href{https://drive.google.com/file/d/1iH77E2Hm2YMaiqnrJ4hex51qNb7l8r2H/view?usp=sharing}{[Certificate]}}  \emph{}}{}
+       \resumeProjectHeading
+          {\textbf{e-Yantra Robotics Competition IIT Bombay 2021-22 }{: Became one of the 8 finalists from India in this}\\{\hspace{1cm}national robotics competition. \href{https://drive.google.com/file/d/1MBo3e82uaNQF-xQURSKs-ivb18HkW_re/view?usp=sharing}{[Certificate]}}  \emph{}}{}  
+          \resumeProjectHeading       
+          {\textbf{Director's Award for Best Scientific Mind} {: Institute of Engineering \& Management, MAKAUT }{\href{https://drive.google.com/file/d/1Vcn8EwxtiLHQfLacnkTJhudcBTKs6mTX/view?usp=sharing}{[Certificate]}}  \emph{}}{}
+        \resumeProjectHeading
+          {\textbf{India International Science Festival 2021 }{: Two of my projects got selected within the top 50 projects among }\\{\hspace{1cm}1200 projects submitted. Represented my university in National Level in this competition.\href{https://drive.google.com/file/d/1MsfGuQ3WPMc7_l01knlyHF4t9pTGjdmC/view?usp=sharing}{ [Certificate]}}  \emph{}}{}
+        \resumeProjectHeading
+          {\textbf{St Jude's High School Topper ISC, 2019 }{} {\href{https://drive.google.com/file/d/17JksVS9QvnPLLEgQmwdQmN1wrRj1l-JV/view?usp=sharing}{[Appreciation Letter from Chief Minister, Gov of West Bengal]}}\emph{}}{}  
+\resumeSubHeadingListEnd
+
+
+  %-----------VOLUNTEERING EXPERIENCES-----------
+  \section{Volunteering Experiences}
+    \resumeSubHeadingListStart
+      
+       \resumeProjectHeading
+          {\textbf{Entrepreneurship Cell IEM} {\href{https://drive.google.com/file/d/14v1X9Q3XUsJiIK3KlvAahQYkZwiyj3MK/view?usp=sharing}{[Letter]}}  \emph{}}{2021-22}
+          \resumeItemListStart
+            \resumeItem{Being the R\&D head, I looked into the development of innovative projects \& other organizational initiatives.} 
+            \resumeItemListEnd
+       \resumeProjectHeading
+          {\textbf{Google Developer Students Club IEM}  \emph{}}{2020-21}
+          \resumeItemListStart
+            \resumeItem{I was the Working Team Member of DSC IEM in hardware department.}
+            \resumeItem{Took one session on Firmware development using Arduino as the micro-controller.}
+          \resumeItemListEnd   
+          \resumeProjectHeading
+          {\textbf{ROS SUMMIT 2023}  \emph{}}{2020-21}
+          \resumeItemListStart
+            \resumeItem{I was the Working Team Member of DSC IEM in hardware department.}
+            \resumeItem{Took one session on Firmware development using Arduino as the micro-controller.}
+          \resumeItemListEnd 
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
