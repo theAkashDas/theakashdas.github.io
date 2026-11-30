@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Akash Das | R&D Engineer</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -164,7 +164,7 @@ how intelligent hardware–software systems are build and explore AI-driven engi
         </div>
         <div class="scroll-indicator">
             <div class="mouse">
-                <div class="wheel"></div>
+                <div class="edu-wheel"></div>
             </div>
             <span>Scroll to explore</span>
         </div>
@@ -277,42 +277,86 @@ how intelligent hardware–software systems are build and explore AI-driven engi
                         </div>
                     </div>
                     <div class="edu-featured-visual" aria-hidden="true">
-                        <svg viewBox="0 0 400 220" fill="none">
-                            <path class="trace" d="M150 80H110L85 55H30"/>
-                            <path class="pulse" d="M150 80H110L85 55H30" pathLength="100" style="animation-delay:0.0s"/>
-                            <circle class="pad" cx="30" cy="55" r="3.5"/>
-                            <path class="trace" d="M150 110H20"/>
-                            <path class="pulse" d="M150 110H20" pathLength="100" style="animation-delay:1.1s"/>
-                            <circle class="pad" cx="20" cy="110" r="3.5"/>
-                            <path class="trace" d="M150 140H110L85 165H45"/>
-                            <path class="pulse" d="M150 140H110L85 165H45" pathLength="100" style="animation-delay:2.0s"/>
-                            <circle class="pad" cx="45" cy="165" r="3.5"/>
-                            <path class="trace" d="M250 80H290L315 55H370"/>
-                            <path class="pulse" d="M250 80H290L315 55H370" pathLength="100" style="animation-delay:1.5s"/>
-                            <circle class="pad" cx="370" cy="55" r="3.5"/>
-                            <path class="trace" d="M250 110H380"/>
-                            <path class="pulse" d="M250 110H380" pathLength="100" style="animation-delay:0.4s"/>
-                            <circle class="pad" cx="380" cy="110" r="3.5"/>
-                            <path class="trace" d="M250 140H290L315 165H355"/>
-                            <path class="pulse" d="M250 140H290L315 165H355" pathLength="100" style="animation-delay:2.5s"/>
-                            <circle class="pad" cx="355" cy="165" r="3.5"/>
-                            <path class="trace" d="M175 60V40L160 25V12"/>
-                            <path class="pulse" d="M175 60V40L160 25V12" pathLength="100" style="animation-delay:0.8s"/>
-                            <circle class="pad" cx="160" cy="12" r="3.5"/>
-                            <path class="trace" d="M225 60V40L240 25V12"/>
-                            <path class="pulse" d="M225 60V40L240 25V12" pathLength="100" style="animation-delay:2.2s"/>
-                            <circle class="pad" cx="240" cy="12" r="3.5"/>
-                            <path class="trace" d="M175 160V180L160 195V208"/>
-                            <path class="pulse" d="M175 160V180L160 195V208" pathLength="100" style="animation-delay:1.8s"/>
-                            <circle class="pad" cx="160" cy="208" r="3.5"/>
-                            <path class="trace" d="M225 160V180L240 195V208"/>
-                            <path class="pulse" d="M225 160V180L240 195V208" pathLength="100" style="animation-delay:0.2s"/>
-                            <circle class="pad" cx="240" cy="208" r="3.5"/>
-                            <rect class="chip" x="150" y="60" width="100" height="100" rx="8"/>
-                            <rect class="chip-die" x="159" y="69" width="82" height="82" rx="4"/>
-                            <circle class="pad" cx="168" cy="78" r="2"/>
-                            <text class="chip-text" x="200" y="107">EMBEDDED</text>
-                            <text class="chip-text" x="200" y="123">SYSTEMS</text>
+                        <svg viewBox="0 0 600 260" fill="none">
+                            <defs>
+                                <clipPath id="eduWaveClip"><rect x="40" y="226" width="530" height="30"/></clipPath>
+                            </defs>
+
+                            <!-- PCB traces and signal pulses -->
+                            <path class="trace" d="M250 135H215L195 155V208H108"/>
+                            <path class="pulse" d="M250 135H215L195 155V208H108" pathLength="100"/>
+                            <path class="trace" d="M350 135H385L405 155V174H448"/>
+                            <path class="pulse" d="M350 135H385L405 155V174H448" pathLength="100" style="animation-delay:1.4s"/>
+                            <path class="trace" d="M278 60V40L258 20H190"/>
+                            <path class="pulse" d="M278 60V40L258 20H190" pathLength="100" style="animation-delay:0.7s"/>
+                            <path class="trace" d="M322 60V40L342 20H410"/>
+                            <path class="pulse" d="M322 60V40L342 20H410" pathLength="100" style="animation-delay:2.1s"/>
+                            <path class="trace" d="M300 160V226"/>
+                            <path class="pulse" d="M300 160V226" pathLength="100" style="animation-delay:1s"/>
+                            <circle class="pad" cx="190" cy="20" r="3.5"/>
+                            <circle class="pad" cx="410" cy="20" r="3.5"/>
+
+                            <!-- Microcontroller -->
+                            <path class="pin" d="M265 60v-8M290 60v-8M310 60v-8M335 60v-8M265 160v8M290 160v8M310 160v8M335 160v8M250 75h-8M250 95h-8M250 115h-8M250 135h-8M350 75h8M350 95h8M350 115h8M350 135h8"/>
+                            <rect class="solid" x="250" y="60" width="100" height="100" rx="8"/>
+                            <rect class="chip-die" x="259" y="69" width="82" height="82" rx="4"/>
+                            <circle class="pad" cx="268" cy="78" r="2"/>
+                            <text class="chip-text" x="300" y="107">EMBEDDED</text>
+                            <text class="chip-text" x="300" y="123">SYSTEMS</text>
+
+                            <!-- Ground -->
+                            <path class="ground" d="M30 217H585"/>
+
+                            <!-- Robotic arm -->
+                            <path class="solid" d="M60 216L68 198H102L110 216Z"/>
+                            <g transform="translate(85 198)">
+                                <g class="arm-shoulder">
+                                    <rect class="solid" x="0" y="-7" width="80" height="14" rx="7"/>
+                                    <path class="detail" d="M16 0H64"/>
+                                    <g transform="translate(80 0)">
+                                        <g class="arm-elbow">
+                                            <rect class="solid" x="0" y="-5" width="62" height="10" rx="5"/>
+                                            <g transform="translate(62 0)">
+                                                <g class="claw-top"><path class="claw" d="M0 -3L10 -10L20 -6"/></g>
+                                                <g class="claw-bottom"><path class="claw" d="M0 3L10 10L20 6"/></g>
+                                                <circle class="solid" r="5"/>
+                                            </g>
+                                            <circle class="solid" r="8"/>
+                                            <circle class="led" r="2.5"/>
+                                        </g>
+                                    </g>
+                                    <circle class="solid" r="10"/>
+                                    <circle class="led" r="3"/>
+                                </g>
+                            </g>
+
+                            <!-- Mobile robot with LiDAR and depth camera -->
+                            <path class="scan" d="M490.6 129.2A18 18 0 0 1 519.4 129.2"/>
+                            <path class="scan" d="M479.4 120.8A32 32 0 0 1 530.6 120.8" style="animation-delay:0.3s"/>
+                            <path class="scan" d="M468.2 112.4A46 46 0 0 1 541.8 112.4" style="animation-delay:0.6s"/>
+                            <rect class="solid" x="487" y="140" width="36" height="18" rx="5"/>
+                            <path class="lidar-beam" d="M493 149h6"/>
+                            <path class="detail" d="M495 158v4M515 158v4M460 162v-22"/>
+                            <circle class="led" cx="460" cy="137" r="3"/>
+                            <rect class="solid" x="448" y="162" width="114" height="26" rx="6"/>
+                            <rect class="solid" x="562" y="165" width="14" height="18" rx="3"/>
+                            <circle class="led" cx="569" cy="171" r="2"/>
+                            <circle class="led" cx="569" cy="178" r="2" style="animation-delay:0.8s"/>
+                            <path class="detail" d="M486 175h38"/>
+                            <circle class="led" cx="540" cy="174" r="2.5" style="animation-delay:0.4s"/>
+                            <g transform="translate(470 199)">
+                                <circle class="solid" r="17"/>
+                                <g class="edu-wheel"><path class="detail" d="M-12 0H12M0 -12V12"/><circle class="pad" r="4"/></g>
+                            </g>
+                            <g transform="translate(540 199)">
+                                <circle class="solid" r="17"/>
+                                <g class="edu-wheel"><path class="detail" d="M-12 0H12M0 -12V12"/><circle class="pad" r="4"/></g>
+                            </g>
+
+                            <!-- PWM signal -->
+                            <g clip-path="url(#eduWaveClip)">
+                                <path class="wave" d="M-20 248h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18h18v-16h24v16h18"/>
+                            </g>
                         </svg>
                     </div>
                 </div>

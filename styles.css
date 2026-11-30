@@ -1487,7 +1487,7 @@ body {
 .edu-featured {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
     align-items: center;
     gap: 2rem;
     border-color: var(--border-accent);
@@ -1536,7 +1536,7 @@ body {
 .edu-featured-visual svg {
     display: block;
     width: 100%;
-    max-width: 460px;
+    max-width: 640px;
     margin: 0 auto;
 }
 
@@ -1561,10 +1561,11 @@ body {
     stroke-width: 1.5;
 }
 
-.edu-featured-visual .chip {
+.edu-featured-visual .solid {
     fill: var(--bg-primary);
     stroke: var(--accent);
     stroke-width: 2;
+    stroke-linejoin: round;
 }
 
 .edu-featured-visual .chip-die {
@@ -1581,7 +1582,77 @@ body {
     text-anchor: middle;
 }
 
-/* Pulses travel from the chip out to the pads */
+.edu-featured-visual .pin,
+.edu-featured-visual .detail,
+.edu-featured-visual .claw {
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.edu-featured-visual .pin,
+.edu-featured-visual .detail {
+    opacity: 0.55;
+}
+
+.edu-featured-visual .ground {
+    stroke: var(--accent-blue);
+    stroke-width: 1.5;
+    stroke-dasharray: 4 6;
+    opacity: 0.5;
+}
+
+.edu-featured-visual .led {
+    fill: var(--accent);
+    animation: eduBlink 1.6s ease-in-out infinite;
+}
+
+.edu-featured-visual .scan {
+    stroke: var(--accent-blue);
+    stroke-width: 2;
+    stroke-linecap: round;
+    opacity: 0.2;
+    animation: eduScan 1.8s ease-out infinite;
+}
+
+.edu-featured-visual .lidar-beam {
+    stroke: var(--accent-blue);
+    stroke-width: 4;
+    stroke-linecap: round;
+    animation: eduSweep 1.8s ease-in-out infinite alternate;
+}
+
+.edu-featured-visual .wave {
+    stroke: var(--accent-purple);
+    stroke-width: 2;
+    animation: eduWave 1.5s linear infinite;
+}
+
+/* Rotations pivot on each group's own origin (the joint or axle) */
+.edu-featured-visual .arm-shoulder {
+    transform: rotate(-98deg);
+    animation: eduShoulder 5s ease-in-out infinite alternate;
+}
+
+.edu-featured-visual .arm-elbow {
+    transform: rotate(88deg);
+    animation: eduElbow 5s ease-in-out infinite alternate;
+}
+
+.edu-featured-visual .claw-top {
+    animation: eduClawTop 2.5s ease-in-out infinite alternate;
+}
+
+.edu-featured-visual .claw-bottom {
+    animation: eduClawBottom 2.5s ease-in-out infinite alternate;
+}
+
+.edu-featured-visual .edu-wheel {
+    animation: eduSpin 3s linear infinite;
+}
+
+/* Pulses travel from the chip outwards */
 @keyframes eduPulse {
     to { stroke-dashoffset: -100; }
 }
@@ -1590,10 +1661,51 @@ body {
     50% { opacity: 0.3; }
 }
 
+@keyframes eduShoulder {
+    from { transform: rotate(-114deg); }
+    to { transform: rotate(-80deg); }
+}
+
+@keyframes eduElbow {
+    from { transform: rotate(104deg); }
+    to { transform: rotate(72deg); }
+}
+
+@keyframes eduClawTop {
+    from { transform: rotate(-16deg); }
+    to { transform: rotate(6deg); }
+}
+
+@keyframes eduClawBottom {
+    from { transform: rotate(16deg); }
+    to { transform: rotate(-6deg); }
+}
+
+@keyframes eduSpin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes eduScan {
+    30% { opacity: 1; }
+    100% { opacity: 0.2; }
+}
+
+@keyframes eduSweep {
+    to { transform: translateX(18px); }
+}
+
+@keyframes eduWave {
+    to { transform: translateX(-60px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .edu-status-dot,
+    .edu-featured-visual * {
+        animation: none !important;
+    }
+
     .edu-featured-visual .pulse {
-        animation: none;
+        display: none;
     }
 }
 
